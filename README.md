@@ -43,3 +43,7 @@ export SHADOWSOCKS_RUST_VERSION=v1.21.2
 export XRAY_PLUGIN_VERSION=v1.8.24
 export XRAY_VERSION=v1.8.24
 ```
+
+## Reference
+
+- <https://core-tutorial.argsment.com/zh/>

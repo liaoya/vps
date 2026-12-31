@@ -4,7 +4,7 @@ name: proxy
 services:
   client:
     hostname: client
-    image: docker.io/teddysun/xray:25.8.3 # 1.8.24
+    image: docker.io/teddysun/xray:25.12.8
     ports:
       - 1080:1080
       - 1081:1081

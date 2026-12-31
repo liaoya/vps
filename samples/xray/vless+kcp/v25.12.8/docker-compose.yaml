@@ -1,7 +1,7 @@
 ---
 services:
   server:
-    image: docker.io/teddysun/xray:25.8.3
+    image: docker.io/teddysun/xray:25.12.8
     restart: always
     ports:
       - 28672:28672/tcp
@@ -10,7 +10,7 @@ services:
       - "./server.json:/etc/xray/config.json"
 
   client:
-    image: docker.io/teddysun/xray:25.8.3
+    image: docker.io/teddysun/xray:25.12.8
     ports:
       - 1080:1080
       - 1081:1081

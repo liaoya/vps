@@ -32,6 +32,14 @@ Example:
 EOF
 }
 
+# declare -a _commands=(mkcert)
+# for _cmd in "${_commands[@]}"; do
+#     if ! command -v "${_cmd}" 1>/dev/null 2>&1; then
+#         echo "${_commands[@]}" "are required and ${_cmd} is missing"
+#         exit 1
+#     fi
+# done
+
 declare -A XRAY
 export XRAY
 

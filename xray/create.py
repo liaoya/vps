@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 
 import argparse
-
-
 from typing import Any
 
 
@@ -34,13 +32,17 @@ if __name__ == "__main__":
     )
     parser.add_argument("-o", "--option-file", help="option file name")
     parser.add_argument(
-        "-m", "--mode", choices=("client", "server"), default="server", help=""
+        "-m", "--mode", choices=("client", "server"), default="server", help="Xray mode"
     )
     parser.add_argument(
-        "-p", "--protocol", choices=("shadowsocks", "vless"), default="vless", help=""
+        "-p",
+        "--protocol",
+        choices=("shadowsocks", "vless"),
+        default="vless",
+        help="xray protocol"
     )
     parser.add_argument(
-        "-s", "--stream", choices=("kcp", "quic"), default="kcp", help=""
+        "-s", "--stream", choices=("kcp", "xhttp"), default="xhttp", help="xray stream"
     )
     parser.add_argument("-v", "-verbose", action="count", default=0, help="")
     args = parser.parse_args()

@@ -1,0 +1,7 @@
+target-version = "py312"
+respect-gitignore = true
+line-length = 120
+
+[format]
+indent-style = "space"
+docstring-code-format = true
